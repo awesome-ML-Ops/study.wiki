@@ -2,7 +2,7 @@
     * 문성주
     * 윤성국
 2. 스터디 자료
-    * Overview
+    * [Overview](https://github.com/awesome-ML-Ops/study/blob/master/slide/pdf/001_Awesome_MLops_overview.pdf)
     * DVC
     * ModelDB
     
